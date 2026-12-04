@@ -99,39 +99,6 @@ A Flutter-based medicine assistance application with medication scheduling, remi
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/NirmalThirumal">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NirmalThirumal&show_icons=true&hide_border=true&bg_color=F8F5FF&title_color=8064B5&icon_color=9A83D3&text_color=514B60&ring_color=9A83D3" alt="Nirmal's GitHub statistics" />
-</a>
-<a href="https://github.com/NirmalThirumal">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NirmalThirumal&layout=compact&hide_border=true&bg_color=F8F5FF&title_color=8064B5&text_color=514B60" alt="Most used languages" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=NirmalThirumal&hide_border=true&background=F8F5FF&ring=9A83D3&fire=E8A6C3&currStreakLabel=8064B5&sideLabels=514B60&dates=777080&currStreakNum=514B60&sideNums=514B60" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NirmalThirumal&bg_color=F8F5FF&color=514B60&line=9A83D3&point=E8A6C3&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/NirmalThirumal/NirmalThirumal/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -150,8 +117,6 @@ A Flutter-based medicine assistance application with medication scheduling, remi
 </a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=NirmalThirumal&label=Profile%20Views&color=C7B7E8&style=flat" alt="Profile views" />
 
 **Thanks for visiting my profile!** 😊
 
