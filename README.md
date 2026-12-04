@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hey there, I'm Nirmal T! 👋
@@ -53,7 +54,12 @@ I'm a Computer Science Engineering graduate interested in **Artificial Intellige
 
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch and scikit-learn" />
 
-`Pandas` · `NumPy` · `LangChain` · `LangGraph`
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-4B6BFB?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+</p>
 
 **Tools & Technologies**
 
@@ -83,7 +89,7 @@ A machine learning application that predicts loan eligibility from applicant fin
 
 ### 3. Carpooling Web Application
 
-A full-stack carpooling platform developed using the MERN stack. The project strengthened practical skills in frontend development, backend architecture, REST API integration, database management, and interactive application workflows.
+A full-stack ride-sharing platform that connects drivers and passengers for shared journeys. Supports ride publishing, search, seat booking, distance-based fare calculation, real-time chat, and user ratings. Integrates secure authentication and location-based services for a seamless carpooling experience.
 
 **Technologies:** MongoDB · Express.js · React.js · Node.js · JavaScript
 
@@ -111,9 +117,6 @@ A Flutter-based medicine assistance application with medication scheduling, remi
 </a>
 <a href="mailto:nirmal.thirumal@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-F7D6E6?style=for-the-badge&logo=gmail&logoColor=B4235A" alt="Email" />
-</a>
-<a href="https://github.com/NirmalThirumal">
-  <img src="https://img.shields.io/badge/GitHub-E8E3F5?style=for-the-badge&logo=github&logoColor=29243A" alt="GitHub" />
 </a>
 
 <br/><br/>
